@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		303DACDC709E4D90B9162AE3 /* README.md */ = {isa = PBXBuildFile; fileRef = F92FBA5B787042318E162AE3; };
 		8812946E2F063F960071ED86 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8812946D2F063F960071ED86 /* WidgetKit.framework */; };
 		881294702F063F960071ED86 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8812946F2F063F960071ED86 /* SwiftUI.framework */; };
 		8812947B2F063F980071ED86 /* CleanerApp_WidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8812946B2F063F960071ED86 /* CleanerApp_WidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
@@ -41,7 +40,6 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		F92FBA5B787042318E162AE3 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		8812946B2F063F960071ED86 /* CleanerApp_WidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CleanerApp_WidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		8812946D2F063F960071ED86 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
 		8812946F2F063F960071ED86 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
@@ -151,7 +149,6 @@
 		888788C42EE006D9009DE313 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				F92FBA5B787042318E162AE3 /* README.md */,
 				888788C32EE006D9009DE313 /* CleanerApp.app */,
 				8812946B2F063F960071ED86 /* CleanerApp_WidgetExtension.appex */,
 			);
@@ -253,13 +250,11 @@
 		};
 /* End PBXProject section */
 
-
 /* Begin PBXResourcesBuildPhase section */
 		881294692F063F960071ED86 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				303DACDC709E4D90B9162AE3 /* README.md */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -271,9 +266,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		881294672F063F960071ED86 /* Sources */ = {
@@ -304,7 +296,6 @@
 		8812947E2F063F980071ED86 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
 				CODE_SIGN_ENTITLEMENTS = CleanerApp_WidgetExtension/CleanerApp_WidgetExtension.entitlements;
@@ -347,7 +338,6 @@
 		8812947F2F063F980071ED86 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
 				CODE_SIGN_ENTITLEMENTS = CleanerApp_WidgetExtension/CleanerApp_WidgetExtension.entitlements;
